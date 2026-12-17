@@ -50,6 +50,12 @@ def main():
             text="please enter a service"
         )
 
+        current_time = time.asctime()
+
+        time_label = Label(
+            text=f"time of use: {current_time}"
+        )
+
 
         def restartFunction():
 
@@ -254,7 +260,9 @@ def main():
     FunctionWindowClass.service_text.pack()
     FunctionWindowClass.service_text.place(x=70,y=200)
 
-    
+
+    WindowRoot.time_label.pack()
+    WindowRoot.time_label.place(x=80,y=570)    
     WindowRoot.inp_title.pack()
     WindowRoot.inp_title.place(x=125,y=170)
     WindowRoot.root_label.pack()
