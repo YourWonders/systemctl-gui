@@ -38,6 +38,7 @@ def main():
         root = Tk()
         root.title("systemctl gui")
         root.geometry("400x600")
+        root.resizable(width=False,height=False)
         root.config(
             bg="#8b8b8b"
         )
